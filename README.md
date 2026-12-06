@@ -1,1 +1,1 @@
-## To be Frank, I'd have to change my name.
+## Geology rocks, but Geography is where it's at!
