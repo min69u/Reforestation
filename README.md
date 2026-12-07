@@ -1,1 +1,1 @@
-## Have you heard about corduroy pillows?  They're making headlines!
+## They laughed when I said I wanted to be a comedian – they’re not laughing now.
