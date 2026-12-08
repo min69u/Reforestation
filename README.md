@@ -1,1 +1,1 @@
-## You can't run through a camp site. You can only ran, because it's past tents.
+## I have kleptomania, but when it gets bad, I take something for it.
