@@ -1,1 +1,1 @@
-## I have kleptomania, but when it gets bad, I take something for it.
+## I remember when I was a kid, I opened my fridge and noticed one of my vegetables were crying. I guess I have some emotional cabbage.
