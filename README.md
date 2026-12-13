@@ -1,1 +1,1 @@
-## How does a French skeleton say hello? Bone-jour.
+## Why couldn't the lifeguard save the hippie? He was too far out, man.
