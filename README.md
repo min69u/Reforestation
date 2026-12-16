@@ -1,1 +1,1 @@
-## I used to think I was indecisive, but now I'm not sure.
+## They laughed when I said I wanted to be a comedian – they’re not laughing now.
