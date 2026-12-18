@@ -1,1 +1,1 @@
-## To be Frank, I'd have to change my name.
+## The word queue is ironic. It's just q with a bunch of silent letters waiting in line.
