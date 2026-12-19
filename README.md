@@ -1,1 +1,1 @@
-## Remember, the best angle to approach a problem from is the "try" angle.
+## What's the difference between a guitar and a fish? You can tune a guitar but you can't "tuna" fish!
