@@ -1,1 +1,1 @@
-## Why do cows wear bells? Because their horns don't work.
+## What kind of award did the dentist receive? A little plaque.
