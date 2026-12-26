@@ -1,1 +1,1 @@
-## Don’t interrupt someone working intently on a puzzle. Chances are, you’ll hear some crosswords.
+## Did you hear about the cow who jumped over the barbed wire fence? It was udder destruction.
