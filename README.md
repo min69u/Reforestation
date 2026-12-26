@@ -1,1 +1,1 @@
-## Why is it always hot in the corner of a room? Because a corner is 90 degrees.
+## Why did Dracula lie in the wrong coffin? He made a grave mistake.
