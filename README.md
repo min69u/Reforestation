@@ -1,1 +1,1 @@
-## Did you know the first French fries weren't actually cooked in France? They were cooked in Greece.
+## I am terrified of elevators. I’m going to start taking steps to avoid them.
