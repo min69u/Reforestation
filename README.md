@@ -1,1 +1,1 @@
-## What did the Buffalo say to his little boy when he dropped him off at school? Bison.
+## Did you know the first French fries weren't actually cooked in France? They were cooked in Greece.
