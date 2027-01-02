@@ -1,1 +1,1 @@
-## Why do choirs keep buckets handy? So they can carry their tune
+## What's orange and sounds like a parrot? A Carrot.
